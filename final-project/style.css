@@ -56,21 +56,40 @@ html {
     background-image: url("https://images.unsplash.com/photo-1446776811953-b23d57bd21aa?auto=format&fit=crop&w=2000&q=85");
     background-size: cover;
     background-position: center;
+
+    display: flex;
+    align-items: center;
+}
+
+.hero-text {
+    margin-left: 10%;
+    max-width: 650px;
+}
+
+.hero-small {
+    font-size: 13px;
+    color: #69c9ff;
+    font-weight: bold;
+    letter-spacing: 3px;
 }
 
 .story {
-    padding: 2rem;
-    max-width: 800px;
-    margin: 0 auto;
+    padding-top: 80px;
+    padding-bottom: 80px;
+    max-width: 1000px;
 }
 
-.header h1 {
-    font-size: 50px;
-    margin-bottom: 1rem;
+.header {
     text-align: center;
-    text-transform: uppercase;
-    font-weight: bold;
+    margin-bottom: 35px;
 
+}
+
+.category {
+    font-size: 13px;
+    color: #69c9ff;
+    font-weight: bold;
+    letter-spacing: 3px;
 }
 
 .byline {
