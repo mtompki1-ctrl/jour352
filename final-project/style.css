@@ -1,35 +1,54 @@
 body {
     margin: 0;
     padding: 0;
-    background-color: #16283fda;
-    color: #222222;
-    font-family: 'Times New Roman', Times, serif, Arial, sans-serif; 
-    font-size:12px;
-    line-height: 1.7;
+    background-color: #080f1c;
+    color: #eeeeee;
+    font-family: "DM Sans", sans-serif;
+    font-size:13px;
+    line-height: 1.8;
+}
+
+
+#page-wrapper {
+    width: 100%;
+    overflow: hidden;
+}
+
+h1, h2, h3 {
+    font-family: "Space Grotesk", sans-serif;
+    font-weight: 700;
+}
+
+p {
+    margin-bottom: 22px;
+}
+
+html {
+    scroll-behavior: smooth;
 }
 
 .navbar {
-    background-color: #f8f9fa;
-    padding: 1rem;
+    background-color: #080f1c;
+    padding: 18px 30px;
+    border-bottom: 1px solid #24354a;
 }
-
-#page-wrapper {
-    max-width: 1000px;
-    width: 90%;
-    margin: 40px auto;
-    padding: 30px;
-    background-color:#ffffff;
-}
-
 .navbar-brand {
-    font-size: 1.5rem;
+    color: #ffffff;
+    font-family: "Space Grotesk", sans-serif;
+    font-size: 22px;
     font-weight: bold;
 }
 
 .nav-link {
-    color: #000000;
-    text-decoration: none;
-    margin-right: 1rem;
+    color: #c5d2df;
+    margin-left: 20px;
+    font-size: 13px;
+    textr-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.nav-link:hover {
+    color: #69c9ff;
 }
 
 .hero {
