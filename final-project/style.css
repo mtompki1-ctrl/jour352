@@ -158,10 +158,9 @@ html {
 }
 
 .chapter p {
-    color: #c5cfda;
+    color: #b8c7d7;
     font-size: 16px;
     line-height: 1.8;  
-    font-weight: bold;
 }
 
 blockquote {
@@ -171,38 +170,66 @@ blockquote {
     margin: 45px 0;
     padding: 25px 35px;
     background-color: #101f32;
+    line-height: 1.5;
+    border-left: 4px solid #69c9ff;
 }
 
-figure {
-    margin: 0;
-    padding: 0;
-    text-align: center;
+blockquote cite {
+    font-size: 13px;
+    font-family: "DM Sans", sans-serif;
+    color: #69c9ff;
+    display: block;
+    margin-top: 15px;
+    letter-spacing: 1px;
 }
 
-figure img {
-    max-width: 100%;
-    height: auto;
-    text-align: center;
+.three-column {
+    background-color: #101f32;
+    padding: 65px 40px;
+    margin-top: 100px;
 }
 
-figcaption {
-    font-size: 0.9rem;
-    color: #6c757d;
-    margin-top: 0.5rem;
-    text-align: center;
-    margin-bottom: 1rem;
+.column-card {
+    height: 100%;
+    background-color: #172b43;
+    padding: 30px;
+    border: 1px solid #2a415a;
 }
+
+.column-card h3 {
+    font-size: 20px;
+    color: #eeeeee;
+    margin-bottom: 15px;
+}
+
+.column-card i {
+    font-size: 30px;
+    color: #69c9ff;
+    margin-bottom: 20px;
+    display: block;
+}
+
+.column-card p {
+    color: #b8c7d7;
+    font-size: 14px; 
+}
+
 
 footer {
-    background-color: #f8f9fa;
-    padding: 1rem;
+    background-color: #050a13;
+    color: #eeeeee;
+    padding: 55px 20px;
     text-align: center;
-    font-size: 0.9rem;
-    color: #6c757d;
+    border-top: 1px solid #24354a;
+}
+
+.footer h3 {
+    font-size: 25px;
+    letter-spacing: 3px;
 }
 
 footer p {
-    margin: 0;
+    color: #9eacbd;
 }
 
 #related-items  {
