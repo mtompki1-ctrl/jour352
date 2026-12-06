@@ -73,6 +73,24 @@ html {
     letter-spacing: 3px;
 }
 
+.hero-button {
+    display: inline-block;
+    padding: 13px 22px;
+    background-color: #69c9ff;
+    color: #080f1c;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 4px;
+    margin-top: 15px;
+    font-size: 13px;
+    letter-spacing: 1px;
+}
+
+.hero-button:hover {
+    background-color: #eeeeee;
+    color: #080f1c;
+}
+
 .story {
     padding-top: 80px;
     padding-bottom: 80px;
@@ -93,17 +111,28 @@ html {
     letter-spacing: 3px;
 }
 
+.header h2 {
+    font-size: 48px;
+    margin: 20px auto;
+    max-width: 850px;
+    font-weight: bold;
+    color: #eeeeee;
+    line-height: 1.2;
+}
+
 .byline {
-    font-size: 30px;
-    color: #6c757d;
-    margin-bottom: 1rem;
+    font-size: 14px;
+    color: #8fa1b5;
     text-align: center;
     font-weight: bold;
 }
 
 .intro {
-    font-size: 1.2rem;
-    margin-bottom: 1rem;
+    max-width: 750px;
+    margin: 0 auto 50px auto;
+    font-size: 21px;
+    text-align: center;
+    color: #cbd6e2
 }
 
 .chapter h2 {
