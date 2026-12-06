@@ -2,6 +2,13 @@ body {
     margin: 0;
     padding: 0;
     background-color: #080f1c;
+
+    background-image: url("images/star-background.jpg");    
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+
     color: #eeeeee;
     font-family: "DM Sans", sans-serif;
     font-size:13px;
@@ -186,7 +193,7 @@ blockquote cite {
 }
 
 .three-column {
-    background-color: #101f32;
+    background-color: rgba(16, 31, 50, 0.75);
     padding: 65px 40px;
     margin-top: 100px;
 }
@@ -218,7 +225,7 @@ blockquote cite {
 
 
 footer {
-    background-color: #050a13;
+    background-color: rgba(5, 10, 19, 0.85);
     color: #eeeeee;
     padding: 55px 20px;
     text-align: center;
