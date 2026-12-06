@@ -43,7 +43,7 @@ html {
     color: #c5d2df;
     margin-left: 20px;
     font-size: 13px;
-    textr-transform: uppercase;
+    text-transform: uppercase;
     letter-spacing: 1px;
 }
 
@@ -135,17 +135,42 @@ html {
     color: #cbd6e2
 }
 
+
+.chapter {
+    margin-top: 100px;
+    margin-bottom: 100px;
+}
+
+.chapter-label {
+    font-size: 13px;
+    color: #69c9ff;
+    font-weight: bold;
+    letter-spacing: 3px;
+    margin-bottom: 15px;
+}
+
 .chapter h2 {
-    font-size: 25px;
-    margin-bottom: 1rem;
+    font-size: 38px;
+    color: #eeeeee;
+    margin-bottom: 30px;
+    max-width: 850px;
     font-weight: bold;
 }
 
-.chapter h3 {
-    font-size: 25px;
-    margin-bottom: 0.5rem;
+.chapter p {
+    color: #c5cfda;
+    font-size: 16px;
+    line-height: 1.8;  
     font-weight: bold;
-    margin-top: 2rem;
+}
+
+blockquote {
+    font-size: 24px;
+    color: #eeeeee;
+    font-family: "Space Grotesk", sans-serif;
+    margin: 45px 0;
+    padding: 25px 35px;
+    background-color: #101f32;
 }
 
 figure {
