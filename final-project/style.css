@@ -124,7 +124,6 @@ html {
 
 .header h2 {
     font-size: 48px;
-    margin: 20px auto;
     max-width: 850px;
     font-weight: bold;
     color: #eeeeee;
@@ -148,7 +147,7 @@ html {
 
 
 .chapter {
-    margin-top: 100px;
+    margin-top: 50px;
     margin-bottom: 100px;
 }
 
