@@ -111,8 +111,12 @@ html {
     background-color: rgba(8, 15, 28, 0.92);
 }
 
-.header {
+.header h1 {
     text-align: center;
+    font-size: 48px;
+    font-famioly: "Space Grotesk", sans-serif;
+    color: #eeeeee;
+    line-height: 1.2;
 }
 
 .category {
@@ -145,10 +149,16 @@ html {
     color: #cbd6e2
 }
 
-
 .chapter {
     margin-top: 50px;
     margin-bottom: 100px;
+    text-align: left;
+}
+
+.chapter figure {
+    max-width: 700px;
+    margin: 0 auto 20px auto;
+    text-align: left
 }
 
 .chapter-label {
@@ -197,6 +207,8 @@ blockquote cite {
     background-color: rgba(16, 31, 50, 0.75);
     padding: 65px 40px;
     margin-top: 100px;
+    display: flex;
+    align-items: stretch;
 }
 
 .column-card {
@@ -204,6 +216,7 @@ blockquote cite {
     background-color: #172b43;
     padding: 30px;
     border: 1px solid #2a415a;
+    margin-bottom: 20px;
 }
 
 .column-card h3 {
@@ -224,6 +237,10 @@ blockquote cite {
     font-size: 14px; 
 }
 
+.column-card p {
+    color: #b8c7d7;
+    font-size: 14px; 
+}
 
 footer {
     background-color: rgba(5, 10, 19, 0.85);
