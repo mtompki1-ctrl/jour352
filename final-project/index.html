@@ -227,14 +227,14 @@
         </div>
         
             <div class="row">
-                <div class="col-md-4">
+                <div class="col-12 col-md-4">
                     <div class="column-card"></div>
                         <i class="bi bi-moon-stars"></i>
                         <h3>Returning to the Moon</h3>
                             <p>Artemis II is an important step toward returning humans to the lunar environment and preparing for future landings.</p>
                 </div>
 
-                <div class="col-md-4">
+                <div class="col-12 col-md-4">
                     <div class="column-card">
                         <i class="bi bi-rocket-takeoff"></i>
                         <h3>New Technology</h3>
@@ -242,7 +242,7 @@
                     </div>
                 </div>
 
-                <div class="col-md-4">
+                <div class="col-12 col-md-4">
                     <div class="column-card">
                         <i class="bi bi-arms-up"></i>
                         <h3>Understanding the Human Experience</h3>
@@ -269,4 +269,117 @@
 <!--jscripts-->
     <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js" integrity="sha384-DfXdz2htPH0lsSSs5nCTpuj/zy4C+OGpamoFVy38MVBnE+IbbVYUew+OrCXaRkfj" crossorigin="anonymous"></script>
 
+<!-- Space Mission Modal HTML -->
+<div id="spaceModal" class="space-modal-overlay">
+  <div class="space-modal-box">
+    <h2>🚀 Incoming Transmission</h2>
+    <p>Commander, are you ready to go on a mission?</p>
+    <div class="space-modal-buttons">
+      <button id="launchBtn" class="btn-launch">Engage Thrusters</button>
+      <button id="abortBtn" class="btn-abort">Stay in Orbit</button>
+    </div>
+  </div>
+</div>
+
+<!-- Space Mission Styling -->
+<style>
+  .space-modal-overlay {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(5, 10, 25, 0.85);
+    backdrop-filter: blur(4px);
+    z-index: 9999;
+    justify-content: center;
+    align-items: center;
+    font-family: 'Courier New', Courier, monospace;
+  }
+
+  .space-modal-box {
+    background: #0b132b;
+    color: #e0fbfc;
+    border: 2px solid #00f5d4;
+    box-shadow: 0 0 25px rgba(0, 245, 212, 0.4);
+    padding: 30px;
+    border-radius: 10px;
+    text-align: center;
+    max-width: 400px;
+    width: 90%;
+  }
+
+  .space-modal-box h2 {
+    margin-top: 0;
+    color: #00f5d4;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+  }
+
+  .space-modal-buttons {
+    margin-top: 25px;
+    display: flex;
+    gap: 15px;
+    justify-content: center;
+  }
+
+  .btn-launch, .btn-abort {
+    padding: 10px 18px;
+    border: none;
+    border-radius: 5px;
+    font-family: inherit;
+    font-weight: bold;
+    cursor: pointer;
+    transition: transform 0.2s, box-shadow 0.2s;
+  }
+
+  .btn-launch {
+    background: #00f5d4;
+    color: #0b132b;
+  }
+
+  .btn-launch:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 15px #00f5d4;
+  }
+
+  .btn-abort {
+    background: transparent;
+    color: #ff5964;
+    border: 1px solid #ff5964;
+  }
+
+  .btn-abort:hover {
+    background: rgba(255, 89, 100, 0.15);
+  }
+</style>
+
+<!-- Space Mission JavaScript -->
+<script>
+  window.addEventListener('DOMContentLoaded', () => {
+    const modal = document.getElementById('spaceModal');
+    const launchBtn = document.getElementById('launchBtn');
+    const abortBtn = document.getElementById('abortBtn');
+
+    // Show the popup 0.5 seconds after the page loads
+    setTimeout(() => {
+      modal.style.display = 'flex';
+    }, 500);
+
+    // Action when clicking "Engage Thrusters"
+    launchBtn.addEventListener('click', () => {
+      modal.style.display = 'none';
+      // Optional: Redirect to a mission page
+      // window.location.href = '/mission-page.html';
+    });
+
+    // Action when clicking "Stay in Orbit"
+    abortBtn.addEventListener('click', () => {
+      modal.style.display = 'none';
+    });
+  });
+</script>
+
+    </body>
 </html>

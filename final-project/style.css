@@ -247,3 +247,79 @@ footer p {
     padding-top: 20px;
     border-top: 3px solid #6a89a7;
 }
+
+
+/* tablet */
+@media screen and (max-width: 991px) {
+    .hero-image {
+        height: 450px;
+    }
+
+    .header h2 {
+        font-size: 36px;
+    }
+
+    .chapter h2 {
+        font-size: 28px;
+    }
+
+    .story {
+        padding: 50px 30px;
+    }
+
+    .three-column {
+        padding: 40px 20px;
+    }
+}
+
+/* desktop */
+
+
+/* large desktop */
+
+/* phones */
+@media screen and (max-width: 767px) {
+    body {
+        font-size: 14px;
+        background-attachment: scroll;
+    }
+
+    navbar {
+        padding: 15px 20px;
+    }
+
+    .hero-image {
+        height: 350px;
+        background-position: center;
+    }
+
+    .intro {
+        font-size: 18px;
+    }
+
+    .header h2 {
+        font-size: 28px;
+    }
+
+    .chapter h2 {
+        font-size: 22px;
+    }
+
+    .story {
+        padding: 30px 20px;
+    }
+
+    bloquote {
+        font-size: 18px;
+        padding: 20px 25px;
+    }
+
+    .three-column {
+        padding: 30px 15px;
+    }
+
+    .column-card {
+        margin-bottom: 20px;
+    }
+}
+
