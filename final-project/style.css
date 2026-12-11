@@ -73,7 +73,19 @@ html {
 
 .audio {
     text-align: right;
-    background-color: #2a415a;
+    background-color: transparent;
+}
+
+.audio p {
+    font-size: 12px;
+    margin-bottom: 5px;
+}
+
+.audio audio {
+    width: 200px;
+    height: 30px;
+    background-color: #172b43;
+    border-radius: 4px;
 }
 
 .story {
