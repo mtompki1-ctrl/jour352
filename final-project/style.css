@@ -1,15 +1,13 @@
 body {
     margin: 0;
     padding: 0;
-    background-color: #080f1c;
-
+    background-color: var(--dark-navy);
     background-image: url("images/star-background.jpg");    
     background-size: cover;
     background-position: center;
     background-attachment: fixed;
     background-repeat: no-repeat;
-
-    color: #eeeeee;
+    color: var(--white);    
     font-family: "DM Sans", sans-serif;
     font-size:13px;
     line-height: 1.8;
@@ -35,23 +33,23 @@ html {
 }
 
 .navbar {
-    background-color: #080f1c;
+    background-color: var(--dark-navy);
     padding: 18px 30px;
     border-bottom: 1px solid #24354a;
 }
 .navbar-brand {
-    color: #69c9ff;
+    color: var(--sky-blue);
     font-family: "Space Grotesk", sans-serif;
     font-size: 22px;
     font-weight: bold;
 }
 
 .navbar-brand:hover {
-    color: #000000;
+    color: var(--black);
 }
 
 .nav-link {
-    color: #c5d2df;
+    color: var(--light-gray);
     margin-left: 20px;
     font-size: 13px;
     text-transform: uppercase;
@@ -59,7 +57,7 @@ html {
 }
 
 .nav-link:hover {
-    color: #69c9ff;
+    color: var(--sky-blue);
 }
 
 .hero-image{
@@ -76,20 +74,20 @@ html {
     padding-bottom: 80px;
     max-width: 1000px;
     margin: 0 auto;
-    background-color: rgba(8, 15, 28, 0.92);
+    background-color: var(--dark-navy);
 }
 
 .header h1 {
     text-align: center;
     font-size: 48px;
     font-family: "Space Grotesk", sans-serif;
-    color: #eeeeee;
+    color: var(--white);    
     line-height: 1.2;
 }
 
 .category {
     font-size: 13px;
-    color: #69c9ff;
+    color: var(--sky-blue);
     font-weight: bold;
     letter-spacing: 3px;
     text-align: center;
@@ -99,13 +97,13 @@ html {
     font-size: 48px;
     max-width: 850px;
     font-weight: bold;
-    color: #eeeeee;
+    color: var(--white);
     line-height: 1.2;
 }
 
 .byline {
     font-size: 14px;
-    color: #8fa1b5;
+    color: var(--light-gray);
     text-align: center;
     font-weight: bold;
 }
@@ -154,21 +152,21 @@ html {
 
 .chapter figure figcaption {
     font-size: 13px;
-    color: #c5d2df;
+    color: var(--light-gray);
     margin-top: 5px;
     line-height: 1.4; 
 }
 
 .chapter figure cite {
     font-size: 11px;
-    color: #8fa1b5;
+    color: var(--light-gray);
     display: block;
     margin-top: 10px;
 }
 
 .chapter-label {
     font-size: 13px;
-    color: #69c9ff;
+    color: var(--sky-blue);
     font-weight: bold;
     letter-spacing: 3px;
     margin-bottom: 15px;
@@ -177,7 +175,7 @@ html {
 
 .chapter-label2 {
     font-size: 13px;
-    color: #69c9ff;
+    color: var(--sky-blue);
     font-weight: bold;
     letter-spacing: 3px;
     margin-bottom: 15px;
@@ -186,7 +184,7 @@ html {
 
 .chapter h2 {
     font-size: 38px;
-    color: #eeeeee;
+    color: var(--white);
     margin-bottom: 30px;
     max-width: 850px;
     font-weight: bold;
@@ -194,27 +192,27 @@ html {
 }
 
 .chapter p {
-    color: #b8c7d7;
+    color: var(--light-gray);
     font-size: 16px;
     line-height: 1.8;  
 }
 
 blockquote {
     font-size: 24px;
-    color: #eeeeee;
+    color: var(--white);
     font-family: "Space Grotesk", sans-serif;
     margin: 45px 0;
     padding: 25px 35px;
-    background-color: #101f32;
+    background-color: var(--dark-navy);
     line-height: 1.5;
-    border-left: 4px solid #69c9ff;
+    border-left: 4px solid var(--sky-blue);
     text-align: left;
 }
 
 blockquote cite {
     font-size: 13px;
     font-family: "DM Sans", sans-serif;
-    color: #69c9ff;
+    color: var(--sky-blue);
     display: block;
     margin-top: 15px;
     letter-spacing: 1px;
@@ -227,14 +225,14 @@ blockquote cite {
 }
 
 .three-column {
-    background-color: rgba(16, 31, 50, 0.75);
+    background-color: var(--dark-navy);
     padding: 65px 40px;
     margin-top: 100px;
 }
 
 .column-card {
     height: 100%;
-    background-color: #172b43;
+    background-color: var(--dark-navy);
     padding: 30px;
     border: 1px solid #2a415a;
     margin-bottom: 20px;
@@ -242,30 +240,25 @@ blockquote cite {
 
 .column-card h3 {
     font-size: 20px;
-    color: #eeeeee;
+    color: var(--white);
     margin-bottom: 15px;
 }
 
 .column-card i {
     font-size: 30px;
-    color: #69c9ff;
+    color: var(--sky-blue);
     margin-bottom: 20px;
     display: block;
 }
 
 .column-card p {
-    color: #b8c7d7;
-    font-size: 14px; 
-}
-
-.column-card p {
-    color: #b8c7d7;
+    color: var(--light-gray);
     font-size: 14px; 
 }
 
 footer {
-    background-color: rgba(5, 10, 19, 0.85);
-    color: #eeeeee;
+    background-color: var(--dark-navy);
+    color: var(--white);
     padding: 55px 20px;
     text-align: center;
     border-top: 1px solid #24354a;
@@ -277,7 +270,7 @@ footer {
 }
 
 footer p {
-    color: #9eacbd;
+    color: var(--light-gray);
 }
 
 
