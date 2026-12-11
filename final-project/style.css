@@ -175,7 +175,7 @@ html {
     text-align: left;
 }
 
-.chaptel-label2 {
+.chapter-label2 {
     font-size: 13px;
     color: #69c9ff;
     font-weight: bold;
@@ -230,8 +230,6 @@ blockquote cite {
     background-color: rgba(16, 31, 50, 0.75);
     padding: 65px 40px;
     margin-top: 100px;
-    display: flex;
-    align-items: stretch;
 }
 
 .column-card {
@@ -289,7 +287,7 @@ footer p {
         height: 450px;
     }
 
-    .header h2 {
+    .header h1 {
         font-size: 36px;
     }
 
@@ -307,9 +305,50 @@ footer p {
 }
 
 /* desktop */
+@media screen and (min-width: 992px) and (max-width: 1199px) {
+    .hero-image {
+        height: 550px;
+    }
 
+    .header h1 {
+        font-size: 42px;
+    }
+
+    .chapter h2 {
+        font-size: 32px;
+    }
+
+    .story {
+        padding: 60px 40px;
+    }
+
+    .three-column {
+        padding: 50px 30px;
+    }
+}
 
 /* large desktop */
+@media screen and (min-width: 1200px) {
+    .hero-image {
+        height: 650px;
+    }
+
+    .header h1 {
+        font-size: 48px;
+    }
+
+    .chapter h2 {
+        font-size: 38px;
+    }
+
+    .story {
+        padding: 80px 60px;
+    }
+
+    .three-column {
+        padding: 65px 40px;
+    }
+}
 
 /* phones */
 @media screen and (max-width: 767px) {
@@ -331,7 +370,7 @@ footer p {
         font-size: 18px;
     }
 
-    .header h2 {
+    .header h1 {
         font-size: 28px;
     }
 
