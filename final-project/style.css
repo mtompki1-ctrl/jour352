@@ -72,10 +72,8 @@ html {
 }
 
 .audio {
-    text-align: center;
-    background-color: #8fa1b5;
-    padding: 20px;
-    border-radius: 4px;
+    text-align: right;
+    background-color: #2a415a;
 }
 
 .story {
