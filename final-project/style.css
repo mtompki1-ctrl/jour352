@@ -71,6 +71,13 @@ html {
     align-items: center;
 }
 
+.audio {
+    text-align: center;
+    background-color: #8fa1b5;
+    padding: 20px;
+    border-radius: 4px;
+}
+
 .story {
     padding-top: 80px;
     padding-bottom: 80px;
@@ -298,6 +305,8 @@ footer p {
         padding: 40px 20px;
     }
 }
+
+
 
 /* desktop */
 @media screen and (min-width: 992px) and (max-width: 1199px) {
