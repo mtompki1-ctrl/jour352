@@ -107,7 +107,6 @@ html {
     padding-bottom: 80px;
     max-width: 1000px;
     margin: 0 auto;
-    text-align: left;
     background-color: rgba(8, 15, 28, 0.92);
 }
 
@@ -152,7 +151,7 @@ html {
 .chapter {
     margin-top: 50px;
     margin-bottom: 100px;
-    text-align: center;
+    text-align: left;
 }
 
 .chapter figure {
@@ -188,6 +187,7 @@ html {
     font-weight: bold;
     letter-spacing: 3px;
     margin-bottom: 15px;
+    text-align: left;
 }
 
 .chapter h2 {
@@ -196,6 +196,7 @@ html {
     margin-bottom: 30px;
     max-width: 850px;
     font-weight: bold;
+    text-align: left;
 }
 
 .chapter p {
@@ -213,6 +214,7 @@ blockquote {
     background-color: #101f32;
     line-height: 1.5;
     border-left: 4px solid #69c9ff;
+    text-align: left;
 }
 
 blockquote cite {
