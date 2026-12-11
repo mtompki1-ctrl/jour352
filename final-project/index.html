@@ -270,15 +270,12 @@
         </div>
     </footer>
 <script>
-    const blursharpDemo = document.getElementById('blursharpDemo');
-const blursharpCards = blursharpDemo.querySelectorAll('.blursharp-card');
+const blursharpCards = blursharpDemo.querySelectorAll('.chapter');
 
 function updateBlurSharp(){
-  const demoRect = blursharpDemo.getBoundingClientRect();
-
   blursharpCards.forEach((card) => {
     const cardRect = card.getBoundingClientRect();
-    const triggerPoint = demoRect.top + demoRect.height * 0.78;
+    const triggerPoint = window.innerHeight * 0.8;
 
     if(cardRect.top < triggerPoint){
       card.classList.add('active');
@@ -286,8 +283,8 @@ function updateBlurSharp(){
   });
 }
 
-blursharpDemo.addEventListener('scroll', updateBlurSharp);
-updateBlurSharp();
+window.addEventListener('scroll', updateBlurSharp);
+updateBlurSharp(); 
 </script>
 
 
