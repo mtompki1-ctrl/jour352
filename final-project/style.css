@@ -175,6 +175,15 @@ html {
     text-align: left;
 }
 
+.chaptel-label2 {
+    font-size: 13px;
+    color: #69c9ff;
+    font-weight: bold;
+    letter-spacing: 3px;
+    margin-bottom: 15px;
+    text-align: center;
+}
+
 .chapter h2 {
     font-size: 38px;
     color: #eeeeee;
