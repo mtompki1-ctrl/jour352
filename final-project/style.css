@@ -152,13 +152,34 @@ html {
 .chapter {
     margin-top: 50px;
     margin-bottom: 100px;
-    text-align: left;
+    text-align: center;
 }
 
 .chapter figure {
     max-width: 700px;
     margin: 0 auto 20px auto;
-    text-align: left
+    text-align: center;
+}
+
+.chapter figure img {
+    width: 100%;
+    height: auto;
+    display: block;
+    border-raidus: 4px;
+}
+
+.chapter figure figcaption {
+    font-size: 13px;
+    color: #c5d2df;
+    margin-top: 5px;
+    line-height: 1.4; 
+}
+
+.chapter figure cite {
+    font-size: 11px;
+    color: #8fa1b5;
+    display: block;
+    margin-top: 10px;
 }
 
 .chapter-label {
