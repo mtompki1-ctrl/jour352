@@ -220,6 +220,12 @@ blockquote cite {
     letter-spacing: 1px;
 }
 
+.data-visual {
+    margin-top: 50px;
+    margin-bottom: 100px;
+    text-align: center;
+}
+
 .three-column {
     background-color: rgba(16, 31, 50, 0.75);
     padding: 65px 40px;
