@@ -1,13 +1,15 @@
 body {
     margin: 0;
     padding: 0;
-    background-color: var(--dark-navy);
+    background-color: #080f1c;
+
     background-image: url("images/star-background.jpg");    
     background-size: cover;
     background-position: center;
     background-attachment: fixed;
     background-repeat: no-repeat;
-    color: var(--white);    
+
+    color: #eeeeee;
     font-family: "DM Sans", sans-serif;
     font-size:13px;
     line-height: 1.8;
@@ -33,23 +35,23 @@ html {
 }
 
 .navbar {
-    background-color: var(--dark-navy);
+    background-color: #080f1c;
     padding: 18px 30px;
     border-bottom: 1px solid #24354a;
 }
 .navbar-brand {
-    color: var(--sky-blue);
+    color: #69c9ff;
     font-family: "Space Grotesk", sans-serif;
     font-size: 22px;
     font-weight: bold;
 }
 
 .navbar-brand:hover {
-    color: var(--black);
+    color: #000000;
 }
 
 .nav-link {
-    color: var(--light-gray);
+    color: #c5d2df;
     margin-left: 20px;
     font-size: 13px;
     text-transform: uppercase;
@@ -57,7 +59,7 @@ html {
 }
 
 .nav-link:hover {
-    color: var(--sky-blue);
+    color: #69c9ff;
 }
 
 .hero-image{
@@ -74,20 +76,20 @@ html {
     padding-bottom: 80px;
     max-width: 1000px;
     margin: 0 auto;
-    background-color: var(--dark-navy);
+    background-color: rgba(8, 15, 28, 0.92);
 }
 
 .header h1 {
     text-align: center;
     font-size: 48px;
     font-family: "Space Grotesk", sans-serif;
-    color: var(--white);    
+    color: #eeeeee;
     line-height: 1.2;
 }
 
 .category {
     font-size: 13px;
-    color: var(--sky-blue);
+    color: #69c9ff;
     font-weight: bold;
     letter-spacing: 3px;
     text-align: center;
@@ -97,13 +99,13 @@ html {
     font-size: 48px;
     max-width: 850px;
     font-weight: bold;
-    color: var(--white);
+    color: #eeeeee;
     line-height: 1.2;
 }
 
 .byline {
     font-size: 14px;
-    color: var(--light-gray);
+    color: #8fa1b5;
     text-align: center;
     font-weight: bold;
 }
@@ -152,21 +154,21 @@ html {
 
 .chapter figure figcaption {
     font-size: 13px;
-    color: var(--light-gray);
+    color: #c5d2df;
     margin-top: 5px;
     line-height: 1.4; 
 }
 
 .chapter figure cite {
     font-size: 11px;
-    color: var(--light-gray);
+    color: #8fa1b5;
     display: block;
     margin-top: 10px;
 }
 
 .chapter-label {
     font-size: 13px;
-    color: var(--sky-blue);
+    color: #69c9ff;
     font-weight: bold;
     letter-spacing: 3px;
     margin-bottom: 15px;
@@ -175,7 +177,7 @@ html {
 
 .chapter-label2 {
     font-size: 13px;
-    color: var(--sky-blue);
+    color: #69c9ff;
     font-weight: bold;
     letter-spacing: 3px;
     margin-bottom: 15px;
@@ -184,7 +186,7 @@ html {
 
 .chapter h2 {
     font-size: 38px;
-    color: var(--white);
+    color: #eeeeee;
     margin-bottom: 30px;
     max-width: 850px;
     font-weight: bold;
@@ -192,27 +194,27 @@ html {
 }
 
 .chapter p {
-    color: var(--light-gray);
+    color: #b8c7d7;
     font-size: 16px;
     line-height: 1.8;  
 }
 
 blockquote {
     font-size: 24px;
-    color: var(--white);
+    color: #eeeeee;
     font-family: "Space Grotesk", sans-serif;
     margin: 45px 0;
     padding: 25px 35px;
-    background-color: var(--dark-navy);
+    background-color: #101f32;
     line-height: 1.5;
-    border-left: 4px solid var(--sky-blue);
+    border-left: 4px solid #69c9ff;
     text-align: left;
 }
 
 blockquote cite {
     font-size: 13px;
     font-family: "DM Sans", sans-serif;
-    color: var(--sky-blue);
+    color: #69c9ff;
     display: block;
     margin-top: 15px;
     letter-spacing: 1px;
@@ -225,14 +227,14 @@ blockquote cite {
 }
 
 .three-column {
-    background-color: var(--dark-navy);
+    background-color: rgba(16, 31, 50, 0.75);
     padding: 65px 40px;
     margin-top: 100px;
 }
 
 .column-card {
     height: 100%;
-    background-color: var(--dark-navy);
+    background-color: #172b43;
     padding: 30px;
     border: 1px solid #2a415a;
     margin-bottom: 20px;
@@ -240,25 +242,25 @@ blockquote cite {
 
 .column-card h3 {
     font-size: 20px;
-    color: var(--white);
+    color: #eeeeee;
     margin-bottom: 15px;
 }
 
 .column-card i {
     font-size: 30px;
-    color: var(--sky-blue);
+    color: #69c9ff;
     margin-bottom: 20px;
     display: block;
 }
 
 .column-card p {
-    color: var(--light-gray);
+    color: #b8c7d7;
     font-size: 14px; 
 }
 
 footer {
-    background-color: var(--dark-navy);
-    color: var(--white);
+    background-color: rgba(5, 10, 19, 0.85);
+    color: #eeeeee;
     padding: 55px 20px;
     text-align: center;
     border-top: 1px solid #24354a;
@@ -270,7 +272,7 @@ footer {
 }
 
 footer p {
-    color: var(--light-gray);
+    color: #9eacbd;
 }
 
 
