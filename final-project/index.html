@@ -28,12 +28,12 @@
 <!--navbar-->
 <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
   <a class="navbar-brand" href="#">The Tompkins Times</a>
-  <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+  <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
     <span class="navbar-toggler-icon"></span>
   </button>
 
   <div class="collapse navbar-collapse" id="navbarSupportedContent">
-    <ul class="navbar-nav mr-auto">
+    <ul class="navbar-nav me-auto">
       <li class="nav-item active">
         <a class="nav-link" href="https://www.bbc.com/news/articles/c0q4w3l0wdvo" target="_blank">The Mission</a>
       </li>
@@ -53,9 +53,6 @@
           <a class="dropdown-item" href="https://www.nasa.gov/wp-content/uploads/2026/11/koch-c.pdf" target="_blank">Christina Koch</a>
           <a class="dropdown-item" href="https://www.asc-csa.gc.ca/eng/astronauts/canadian/retired/bio-jeremy-hansen.asp" target="_blank">Jeremy Hansen</a>
         </ul>
-      </li>
-      <li class="nav-item">
-        <a class="nav-link disabled" href="#" tabindex="-1" aria-disabled="true">Disabled</a>
       </li>
     </ul>
   </div>
@@ -131,7 +128,7 @@
             <p>Artemis, the sister of Apollo in Greek mythology, has been decades in the making. Its seeds were sown in 2004 with what was then called the Constellation program. That’s when development of Orion and SLS began in an effort to return to the moon. Constellation was eventually cancelled in 2011. But the work on SLS and Orion wasn’t scrapped completely. When Artemis was announced in 2017 as part of NASA’s Moon to Mars program, they were repurposed.</p>
        
         <figure>
-            <img src="images/artemis-i-launch.jpg" alt="A spacecraft, Artemis I launching from Kennedy Space Center surrounded by flames and clouds of smoke." class="img-fluid">
+            <img src="images/artemis-i-launch.jpg" alt="The Artemis I spacecraft launching from Kennedy Space Center surrounded by flames and clouds of smoke." class="img-fluid">
                 <figcaption>Artemis I launch from Kennedy Space Center on November 16, 2022.</figcaption>
                     <cite>Credit: NASA</cite>
         </figure>
@@ -172,7 +169,7 @@
             
         <figure> 
             <img src="images/orion-mockup.jpg" alt="An assortment of items, including navy sleeping bags hung to each side of the spacecraft, are positioned in a mockup of the small spacecraft." class="img-fluid">
-                <figcaption>The interior of the Orion capsule mockup at NASA's Johnson Space Center in Houston</figcaption>
+                <figcaption>The interior of the Orion capsule mockup at NASA's Johnson Space Center in Houston.</figcaption>
                     <cite>Credit: NASA</cite>
         </figure>
 
@@ -272,6 +269,29 @@
             </a>
         </div>
     </footer>
+<script>
+    const blursharpDemo = document.getElementById('blursharpDemo');
+const blursharpCards = blursharpDemo.querySelectorAll('.blursharp-card');
+
+function updateBlurSharp(){
+  const demoRect = blursharpDemo.getBoundingClientRect();
+
+  blursharpCards.forEach((card) => {
+    const cardRect = card.getBoundingClientRect();
+    const triggerPoint = demoRect.top + demoRect.height * 0.78;
+
+    if(cardRect.top < triggerPoint){
+      card.classList.add('active');
+    }
+  });
+}
+
+blursharpDemo.addEventListener('scroll', updateBlurSharp);
+updateBlurSharp();
+</script>
+
+
+</div>
 
 </body>
 </html>
